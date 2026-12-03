@@ -1,0 +1,76 @@
+.ai-chat .ai-chat-panel {
+  width: min(440px, calc(100vw - 36px));
+  max-height: min(720px, calc(100dvh - 92px));
+}
+
+.ai-chat .ai-chat-context {
+  display: grid;
+  gap: 2px;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.ai-chat-context strong { color: var(--ink); }
+.ai-chat .ai-chat-messages { min-height: 80px; }
+.ai-chat .ai-message p { font-size: 13px; }
+.ai-chat .ai-message small { font-size: 10px; }
+.ai-chat .ai-chat-form textarea { font-size: 13px; }
+.ai-chat .ai-chat-wait { margin: 0 13px 8px; }
+
+.ai-chat-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: flex-start;
+}
+
+.ai-chat-suggestions button {
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--card);
+  color: var(--ink);
+  font: 600 11px/1.4 Inter, system-ui, sans-serif;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ai-chat-suggestions button:hover { border-color: var(--primary); background: var(--paper); }
+.ai-chat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.ai-chat-actions button {
+  min-height: 30px;
+  padding: 5px 8px;
+  border: 1px solid var(--primary);
+  border-radius: 7px;
+  background: var(--tint);
+  color: var(--primary);
+  font: 700 11px/1.35 Inter, system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.ai-chat-actions button:hover { background: var(--paper); }
+.ai-chat-retry { display: grid; justify-items: start; gap: 7px; margin: 0 13px 8px; }
+.ai-chat-retry .ai-chat-error { margin: 0; }
+
+@media (max-width: 540px) {
+  .ai-chat .ai-chat-panel { width: 100%; max-width: 440px; max-height: calc(100dvh - 76px); }
+  .ai-chat .ai-chat-form textarea { font-size: 16px; }
+}
+
+/* Relatórios PDF no assistente */
+.ai-chat .chat-pdf{display:block;margin-top:9px;padding:7px 12px;border:1px solid var(--primary);border-radius:7px;background:var(--tint);color:var(--ink);font:700 12px Inter,system-ui,sans-serif;cursor:pointer}
+.ai-chat .chat-pdf:disabled{opacity:.6;cursor:wait}
+.ai-chat .chat-pdf:hover:not(:disabled){border-color:var(--ok);background:var(--paper)}
+.ai-chat .chat-benchmark-note{display:block;border-top:1px solid var(--line);padding-top:8px;margin-top:8px;line-height:1.5}
+.ai-chat .chat-pdf-error{color:var(--bad)}
+.ai-chat-launcher .chat-ia-icon{display:grid;place-items:center}
